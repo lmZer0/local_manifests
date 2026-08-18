@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Device Trees para Xiaomi 14 Ultra (aurora) -->
+  <project path="device/xiaomi/aurora" name="Xiaomi-SM8650/android_device_xiaomi_aurora" remote="github" revision="android-16" />
+  <project path="device/xiaomi/sm8650-common" name="Xiaomi-SM8650/android_device_xiaomi_sm8650-common" remote="github" revision="android-16" />
+
+  <!-- Proprietary Vendor Trees -->
+  <project path="vendor/xiaomi/aurora" name="TheMuppets/proprietary_vendor_xiaomi_aurora" remote="github" revision="android-16" />
+  <project path="vendor/xiaomi/sm8650-common" name="TheMuppets/proprietary_vendor_xiaomi_sm8650-common" remote="github" revision="android-16" />
+
+  <!-- Hardware QCOM Common & Kernel Prebuilts -->
+  <project path="hardware/qcom-caf/sm8650" name="LineageOS/android_hardware_qcom_sm8650" remote="github" revision="lineage-22.0" />
+  <project path="device/xiaomi/sm8650-kernel" name="Xiaomi-SM8650/android_device_xiaomi_sm8650-kernel" remote="github" revision="android-16" />
+</manifest>
